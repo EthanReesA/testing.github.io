@@ -1,0 +1,184 @@
+
+/*Import at-rule can be used to load styles from a external stylesheet into the current stylesheet.*/
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Racing+Sans+One&display=swap');
+
+/*Background recolor*/
+body
+{
+    background-color: rgb(23, 23, 31);
+}
+
+/*Div Style - ID*/
+#title
+{
+    color: white;
+    text-align: center;
+    border-bottom-style: solid;
+    border-color: white;
+    margin: 45px;
+    padding: 5px;
+    font-family: "Racing Sans One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/*Div Style- Classes*/
+.heading1
+{
+    color: black;
+    background-color: rgb(231, 24, 24);
+    border: 3px solid rgb(145, 25, 25);;
+    border-radius: 30px;
+    margin: 10px 15px;
+    padding: 3px;
+    font-family: "Manrope", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+
+.paragraph
+{
+    color: white;
+    background-color: rgb(75, 75, 75);
+    border: 3px solid rgb(39, 39, 39);
+    border-radius: 20px;
+    margin: 10px 15px;
+    padding: 5px 10px;
+    font-family: "Manrope", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+
+.heading2
+{
+    color: black;
+    background-color: rgb(24, 121, 231);
+    border: 3px solid rgb(25, 91, 145);;
+    border-radius: 30px;
+    margin: 10px 15px;
+    padding: 3px;
+    font-family: "Manrope", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+
+.heading3
+{
+    color: black;
+    background-color: rgb(221, 50, 175);
+    border: 3px solid rgb(163, 24, 112);;
+    border-radius: 30px;
+    margin: 10px 15px;
+    padding: 3px;
+    font-family: "Manrope", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+
+/*Text Recolors*/
+b
+{
+    color:rgb(255, 213, 1);
+}
+
+py
+{
+    color:rgb(255, 213, 1);
+}
+
+f
+{
+    color:rgb(255, 67, 34);
+}
+
+ic
+{
+    color:rgb(177, 255, 255);
+}
+
+e
+{
+    color:rgb(36, 113, 255);
+}
+
+eth
+{
+    color:rgb(255, 58, 121);
+}
+
+sp
+{
+    color:rgb(226, 197, 152);
+}
+
+/*Navigation Bar on Idle*/
+.navigation{
+ul {
+  list-style-type: none;
+  margin: 20px;
+  padding: 10px;
+  width: 200px;
+  background-color: #2d2d2d;
+  font-family: "Manrope", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+/*Navigation Bar if Active*/
+li a {
+  display: block;
+  color: rgb(255, 255, 255);
+  padding: 8px 16px;
+  text-decoration: none;
+}
+
+/*Navigation Bar when Hovered*/
+li a:hover {
+  background-color: #efc712;
+  color: rgb(39, 39, 39);
+}
+}
+
+/*Another ID style type*/
+#endparagraph{
+    color: white;
+    background-color: rgb(75, 75, 75);
+    border: 3px solid rgb(39, 39, 39);
+    border-radius: 20px;
+    margin: 10px 15px;
+    padding: 5px 10px;
+    font-family: "Racing Sans One", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    text-align: center;
+}
+
+/*Button*/
+button{
+    background-color: rgb(75, 75, 75);
+    border: 3px solid rgb(39, 39, 39);
+    border-radius: 20px;
+    margin: 10px 15px;
+    padding: 5px 10px;
+    font-family: "Racing Sans One", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    text-align: center;
+}
+button a {
+  display: block;
+  color: rgb(255, 255, 255);
+  padding: 8px 16px;
+  text-decoration: none;
+}
+
+button a:hover {
+  background-color: #efc712;
+  color: rgb(39, 39, 39);
+}
